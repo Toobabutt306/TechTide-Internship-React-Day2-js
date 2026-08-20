@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-pine-950: #0E1C17;
+  --color-pine-900: #142822;
+  --color-pine-800: #1B342C;
+  --color-pine-700: #234238;
+
+  --color-emerald-600: #2F7A63;
+  --color-emerald-500: #3E9679;
+  --color-emerald-400: #5DB196;
+
+  --color-plum-700: #5C3652;
+  --color-plum-600: #7C4869;
+  --color-plum-500: #9C5F84;
+
+  --color-terracotta-600: #C85A34;
+  --color-terracotta-500: #E2703F;
+  --color-terracotta-400: #EB8B5C;
+
+  --color-cream-100: #F1EAE0;
+  --color-cream-200: #EDE5D8;
+  --color-cream-400: #B7AD9C;
+  --color-cream-600: #8B8172;
+
+  --font-display: "Fraunces", serif;
+  --font-body: "Sora", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-pine-950);
+  color: var(--color-cream-200);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background-color: var(--color-terracotta-500);
+  color: var(--color-pine-950);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
